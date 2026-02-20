@@ -1,0 +1,30 @@
+<?php
+
+namespace {{ namespace }};
+
+use Illuminate\Console\Command;
+
+class {{ class }} extends Command
+{
+    /**
+     * El nombre y la firma del comando de consola.
+     *
+     * @var string
+     */
+    protected $signature = '{{ command }}';
+
+    /**
+     * La descripción del comando de consola.
+     *
+     * @var string
+     */
+    protected $description = 'Descripción del comando';
+
+    /**
+     * Ejecutar el comando de consola.
+     */
+    public function handle()
+    {
+        //
+    }
+}

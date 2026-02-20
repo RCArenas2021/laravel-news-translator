@@ -1,0 +1,16 @@
+<?php
+
+namespace {{ namespace }};
+
+use {{ namespacedUserModel }};
+
+class {{ class }}
+{
+    /**
+     * Crear una nueva instancia de política.
+     */
+    public function __construct()
+    {
+        //
+    }
+}

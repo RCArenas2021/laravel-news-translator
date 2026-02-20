@@ -1,0 +1,24 @@
+<?php
+
+namespace {{ namespace }};
+
+use Illuminate\Support\ServiceProvider;
+
+class {{ class }} extends ServiceProvider
+{
+    /**
+     * Registrar servicios.
+     */
+    public function register(): void
+    {
+        //
+    }
+
+    /**
+     * Arrancar servicios.
+     */
+    public function boot(): void
+    {
+        //
+    }
+}

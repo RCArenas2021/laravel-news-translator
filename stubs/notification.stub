@@ -1,0 +1,54 @@
+<?php
+
+namespace {{ namespace }};
+
+use Illuminate\Bus\Queueable;
+use Illuminate\Contracts\Queue\ShouldQueue;
+use Illuminate\Notifications\Messages\MailMessage;
+use Illuminate\Notifications\Notification;
+
+class {{ class }} extends Notification
+{
+    use Queueable;
+
+    /**
+     * Crear una nueva instancia de la notificación.
+     */
+    public function __construct()
+    {
+        //
+    }
+
+    /**
+     * Obtener los canales de entrega de la notificación.
+     *
+     * @return array<int, string>
+     */
+    public function via(object $notifiable): array
+    {
+        return ['mail'];
+    }
+
+    /**
+     * Obtener la representación por correo de la notificación.
+     */
+    public function toMail(object $notifiable): MailMessage
+    {
+        return (new MailMessage)
+            ->line('La introducción a la notificación.')
+            ->action('Acción de Notificación', url('/'))
+            ->line('¡Gracias por usar nuestra aplicación!');
+    }
+
+    /**
+     * Obtener la representación en array de la notificación.
+     *
+     * @return array<string, mixed>
+     */
+    public function toArray(object $notifiable): array
+    {
+        return [
+            //
+        ];
+    }
+}

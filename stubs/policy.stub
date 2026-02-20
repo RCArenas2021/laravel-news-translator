@@ -1,0 +1,66 @@
+<?php
+
+namespace {{ namespace }};
+
+use Illuminate\Auth\Access\Response;
+use {{ namespacedModel }};
+use {{ namespacedUserModel }};
+
+class {{ class }}
+{
+    /**
+     * Determinar si el usuario puede ver cualquier modelo.
+     */
+    public function viewAny({{ user }} $user): bool
+    {
+        return false;
+    }
+
+    /**
+     * Determinar si el usuario puede ver el modelo.
+     */
+    public function view({{ user }} $user, {{ model }} ${{ modelVariable }}): bool
+    {
+        return false;
+    }
+
+    /**
+     * Determinar si el usuario puede crear modelos.
+     */
+    public function create({{ user }} $user): bool
+    {
+        return false;
+    }
+
+    /**
+     * Determinar si el usuario puede actualizar el modelo.
+     */
+    public function update({{ user }} $user, {{ model }} ${{ modelVariable }}): bool
+    {
+        return false;
+    }
+
+    /**
+     * Determinar si el usuario puede eliminar el modelo.
+     */
+    public function delete({{ user }} $user, {{ model }} ${{ modelVariable }}): bool
+    {
+        return false;
+    }
+
+    /**
+     * Determinar si el usuario puede restaurar el modelo.
+     */
+    public function restore({{ user }} $user, {{ model }} ${{ modelVariable }}): bool
+    {
+        return false;
+    }
+
+    /**
+     * Determinar si el usuario puede eliminar permanentemente el modelo.
+     */
+    public function forceDelete({{ user }} $user, {{ model }} ${{ modelVariable }}): bool
+    {
+        return false;
+    }
+}

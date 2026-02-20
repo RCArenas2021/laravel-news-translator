@@ -1,0 +1,18 @@
+<?php
+
+namespace {{ namespace }};
+
+use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Scope;
+
+class {{ class }} implements Scope
+{
+    /**
+     * Aplicar el scope a un constructor de consultas Eloquent dado.
+     */
+    public function apply(Builder $builder, Model $model): void
+    {
+        //
+    }
+}

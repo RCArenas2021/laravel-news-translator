@@ -1,0 +1,14 @@
+<?php
+
+namespace {{ namespace }};
+
+class {{ class }}
+{
+    /**
+     * Crear una nueva instancia de clase.
+     */
+    public function __construct()
+    {
+        //
+    }
+}

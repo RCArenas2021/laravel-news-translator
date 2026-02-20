@@ -1,0 +1,28 @@
+<?php
+
+namespace {{ namespace }};
+
+use Illuminate\Foundation\Http\FormRequest;
+
+class {{ class }} extends FormRequest
+{
+    /**
+     * Determinar si el usuario está autorizado para realizar esta solicitud.
+     */
+    public function authorize(): bool
+    {
+        return false;
+    }
+
+    /**
+     * Obtener las reglas de validación que se aplican a la solicitud.
+     *
+     * @return array<string, \Illuminate\Contracts\Validation\ValidationRule|array<mixed>|string>
+     */
+    public function rules(): array
+    {
+        return [
+            //
+        ];
+    }
+}

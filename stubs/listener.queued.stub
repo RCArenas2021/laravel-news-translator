@@ -1,0 +1,27 @@
+<?php
+
+namespace {{ namespace }};
+
+use Illuminate\Contracts\Queue\ShouldQueue;
+use Illuminate\Queue\InteractsWithQueue;
+
+class {{ class }} implements ShouldQueue
+{
+    use InteractsWithQueue;
+
+    /**
+     * Crear el escuchador de eventos.
+     */
+    public function __construct()
+    {
+        //
+    }
+
+    /**
+     * Manejar el evento.
+     */
+    public function handle(object $event): void
+    {
+        //
+    }
+}
